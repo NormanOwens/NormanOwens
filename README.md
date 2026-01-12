@@ -1,5 +1,13 @@
-## Hi there 👋
+## About me
 
+- 🔭 I’m currently working on AWS solutions
+- 🌱 I’m currently learning about Agentic AI
+- 👯 I’m looking to collaborate on Agentcore
+- 🤔 I’m looking for help with Agentcore
+- 💬 Ask me about AWS certifications
+- 📫 How to reach me: Message me on LinkedIn - www.linkedin.com/in/normanowens
+- 😄 Pronouns: he/him
+- ⚡ Fun fact: Cleave is its own antonym
 <!--
 **NormanOwens/NormanOwens** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
